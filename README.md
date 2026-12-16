@@ -58,7 +58,7 @@ The **Price Optimization & Revenue Management software market** is estimated at 
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | [Flexprice](https://github.com/flexprice/flexprice) [<img src="https://img.shields.io/github/stars/flexprice/flexprice?style=social" alt="Stars">](https://github.com/flexprice/flexprice/stargazers) | 6,871 | Usage-based metering & billing platform (Go, AGPLv3). Handles usage-based, credit-based, hybrid pricing—invoices, proration, overages, credits. Composes with Stripe/Chargebee. **Scope**: Pricing *execution*, not optimization. |
 | [decisionrl](https://github.com/DrobyshevDev/decisionrl) [<img src="https://img.shields.io/github/stars/DrobyshevDev/decisionrl?style=social" alt="Stars">](https://github.com/DrobyshevDev/decisionrl/stargazers) | 10 | RL library for operational decisions with **classical OR baselines** (MIT). 9 environments (pricing, inventory, energy, queues, supply chain), 32 RL algorithms. NumPy core; ONNX/FastAPI deploy. |
@@ -69,8 +69,8 @@ The **Price Optimization & Revenue Management software market** is estimated at 
 | [Agentic AI Decision Engine](https://github.com/rusmadrigal/agentic-ai) [<img src="https://img.shields.io/github/stars/rusmadrigal/agentic-ai?style=social" alt="Stars">](https://github.com/rusmadrigal/agentic-ai/stargazers) | 0 | LLM-powered e-commerce pricing engine. Ingests product data + competitor benchmarks → pricing recs with strategy, price, promotion, inventory advice, reasoning, confidence. MIT. |
 | [RevNest](https://github.com/JayceeWU/nvidia-hackathon-revnest) [<img src="https://img.shields.io/github/stars/JayceeWU/nvidia-hackathon-revnest?style=social" alt="Stars">](https://github.com/JayceeWU/nvidia-hackathon-revnest/stargazers) | 0 | AI-assisted revenue management for Airbnb hosts/small hotels. Host dashboard, mock PMS, pricing agent (Revy) with **human approval boundary** (no live PMS mutation). MIT-0. |
 
-> **Sorting**: By GitHub stars (descending). Star badges link to each repo's stargazers page.  
-> *Dynamic Pricing Lab star count approximate (PyPI project; GitHub mirror stars vary).
+> **Sorting**: By GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page.  
+> *Dynamic Pricing Lab Stars_Count approximate (PyPI project; GitHub mirror GitHub_Stars vary).
 
 ---
 
